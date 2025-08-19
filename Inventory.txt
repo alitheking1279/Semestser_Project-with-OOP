@@ -1,0 +1,9 @@
+1                   Strawberry Cup       75                  25  
+2                   Vanilla Stick        70                  40  
+3                   Mango Swirl          85                  20  
+4                   Choco Fudge Bar      90                  15  
+5                   Minty Bites          65                  28  
+6                   Rainbow Pop          80                  22  
+7                   Caramel Scoop        95                  18  
+8                   Oreo Crunch          100                 10  
+9                   Fruit Blast          85                  26  

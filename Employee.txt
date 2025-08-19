@@ -1,0 +1,9 @@
+1                   Laila Berry          Cone Artist          10500  
+2                   Zayn Pop             Ice Cream Loader     9500   
+3                   Ali Tahir            Chef                 12000  
+4                   Mehak Swirl          Cashier              10000  
+5                   Bilal Scoop          Truck Driver         13000  
+6                   Rani Freeze          Flavor Tester        9800   
+7                   Usman Chill          Assistant Server     9000   
+8                   Hira Sprinkle        Customer Host        9700   
+9                   Dani Cone            Cleaner              8500   
